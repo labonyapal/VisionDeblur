@@ -1,4 +1,4 @@
-# Image Deblurring Arena 🔬
+# Image Deblurring Arena 🔬 
 
 > A deep learning project implementing progressive image deblurring architectures — from simple CNN to GAN-based restoration — with a full-stack interactive comparison interface.
 
