@@ -3,7 +3,7 @@
 > A deep learning project implementing progressive image deblurring architectures — from simple CNN to GAN-based restoration — with a full-stack interactive comparison interface.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?style=flat-square&logo=python)
-![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-ee4c2c?style=flat-square&logo=pytorch)
+![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-ee4c2c?style=flat-square&logo=pytorch) 
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.100+-009688?style=flat-square&logo=fastapi)
 ![React](https://img.shields.io/badge/React-18+-61dafb?style=flat-square&logo=react)
 ![CUDA](https://img.shields.io/badge/CUDA-11.8+-76b900?style=flat-square&logo=nvidia)
